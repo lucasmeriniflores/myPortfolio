@@ -1,0 +1,7 @@
+{
+  "name": "Lucas Merini Flores | Portfólio Terminal",
+  "description": "Portfólio interativo no estilo terminal CLI com tela de login, jogo Snake, comandos zsh e download de currículo.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
+
